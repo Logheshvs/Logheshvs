@@ -55,7 +55,7 @@ I'm a **Data Analyst** with an **MSc in Business Analytics** from the **Universi
       <a href="https://logheshvs.github.io/#demo"><b>Try it live →</b></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://doi.org/10.1109/TQCEBT59414.2024.10545124"><img src="assets/sugarcane-leaf.jpg" alt="Sugarcane leaf disease"></a>
+      <a href="https://doi.org/10.1109/TQCEBT59414.2024.10545124"><img src="assets/sugarcane-field.jpg" alt="Sugarcane field in Karnataka, India"></a>
       <h4>🌾 Sugarcane leaf disease classifier</h4>
       A CNN in Python (TensorFlow and Keras) that tells Red Rot, Red Rust and healthy leaves apart across 1,858 images, benchmarked against six other models.<br>
       <a href="https://doi.org/10.1109/TQCEBT59414.2024.10545124"><b>Read the IEEE paper →</b></a>
