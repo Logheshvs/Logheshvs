@@ -20,6 +20,7 @@ I'm a **Data Analyst** with an **MSc in Business Analytics** from the **Universi
 
 - 🔬 **Published:** co-authored an IEEE conference paper (2nd IEEE TQCEBT, 2024) on a CNN that classifies sugarcane leaf disease at **97% accuracy**
 - 📊 **Certified:** Microsoft Power BI and AWS Cloud Foundations
+- 🤖 **AI:** six [Claude Academy certifications](https://logheshvs.github.io/#claude) (Claude 101, Claude Code, Claude Platform, Claude API, Model Context Protocol, AI Fluency), and I build with Claude daily
 - 🌱 **Building:** [HealthAI Suite](https://github.com/Logheshvs/healthai-suite), machine-learning and language tools on the open MIMIC-III clinical demo data *(work in progress)*
 - 🎯 **Looking for:** entry-level data analyst and data science roles where I can contribute, keep learning, and deliver measurable impact
 
@@ -41,6 +42,7 @@ I'm a **Data Analyst** with an **MSc in Business Analytics** from the **Universi
     <td align="center"><img src="logos/jupyter.svg" width="44" alt="Jupyter"><br><sub>Jupyter</sub></td>
     <td align="center"><img src="logos/jira.svg" width="44" alt="Jira"><br><sub>Jira</sub></td>
     <td align="center"><img src="logos/confluence.svg" width="44" alt="Confluence"><br><sub>Confluence</sub></td>
+    <td align="center"><img src="logos/claude.svg" width="44" alt="Claude"><br><sub>Claude</sub></td>
   </tr>
 </table>
 
